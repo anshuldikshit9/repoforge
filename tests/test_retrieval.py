@@ -2,8 +2,8 @@ import io
 from pathlib import Path
 import zipfile
 import pytest
-from educosys_claude.web.retrieval import CodeIndex
-from educosys_claude.context.indexers.code_parser import parse_file
+from repoforge.web.retrieval import CodeIndex
+from repoforge.context.indexers.code_parser import parse_file
 
 
 def archive(entries):

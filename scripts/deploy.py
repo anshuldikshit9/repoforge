@@ -50,7 +50,7 @@ def source_files(include_workflow):
         if len(relative.parts) == 1:
             allowed = path.name in top_level
         else:
-            allowed = relative.parts[0] in {"educosys_claude", "demo_repository", "tests", "scripts"}
+            allowed = relative.parts[0] in {"repoforge", "demo_repository", "tests", "scripts"}
             allowed |= include_workflow and relative.parts[0] == ".github"
         if allowed and path.suffix not in {".pyc", ".db", ".sqlite3", ".zip"}:
             selected.append(relative.as_posix())
@@ -138,7 +138,7 @@ def main():
                            "serviceDetails": {"runtime": "python", "plan": "free", "region": "singapore", "numInstances": 1,
                                               "healthCheckPath": "/health", "envSpecificDetails": {
                                                   "buildCommand": "pip install -r requirements-web.txt",
-                                                  "startCommand": "uvicorn educosys_claude.web.app:app --host 0.0.0.0 --port $PORT"}}}
+                                                  "startCommand": "uvicorn repoforge.web.app:app --host 0.0.0.0 --port $PORT"}}}
                 created = request(client, "POST", "/services", json=payload)
                 service = created.get("service", created)
                 receipt.update(service_id=service["id"], deploy_id=created.get("deployId"), plan="free",

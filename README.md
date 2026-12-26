@@ -4,7 +4,7 @@ RepoForge indexes a selected codebase, retrieves relevant source context, and us
 
 **Web app:** [Open RepoForge](https://codepilot-anshul.onrender.com) · **Source:** [GitHub repository](https://github.com/anshuldikshit9/repoforge)
 
-## Resume-aligned overview
+## Overview
 
 - **Source retrieval:** BM25 ranking with Python AST-aware chunks and line-based fallback chunks to find relevant code for a request.
 - **AI integration:** FastAPI sends the selected context to the configured Groq chat API and structures proposed file changes for review.
@@ -53,7 +53,7 @@ py -m venv .venv
 Copy .env.example to .env if needed. Set GROQ_API_KEY to enable model responses; without a key, the app provides labelled source-search results. Start the server:
 
 ```powershell
-.venv/Scripts/python.exe -m uvicorn educosys_claude.web.app:app --host 127.0.0.1 --port 8765
+.venv/Scripts/python.exe -m uvicorn repoforge.web.app:app --host 127.0.0.1 --port 8765
 ```
 
 Open http://127.0.0.1:8765. Keep credentials in local environment settings and out of Git.

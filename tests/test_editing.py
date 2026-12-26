@@ -6,8 +6,8 @@ import httpx
 import pytest
 from fastapi.testclient import TestClient
 
-import educosys_claude.web.app as web
-from educosys_claude.web.editing import Workspace, read_repository, safe_path
+import repoforge.web.app as web
+from repoforge.web.editing import Workspace, read_repository, safe_path
 from test_retrieval import archive
 from test_web import client
 

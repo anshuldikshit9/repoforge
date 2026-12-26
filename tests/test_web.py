@@ -1,7 +1,7 @@
 import httpx
 import pytest
 from fastapi.testclient import TestClient
-import educosys_claude.web.app as web
+import repoforge.web.app as web
 from test_retrieval import archive
 
 

@@ -1,6 +1,6 @@
 from types import SimpleNamespace
 import pytest
-from educosys_claude.tasks.task_store import SQLiteTaskStore, TaskType
+from repoforge.tasks.task_store import SQLiteTaskStore, TaskType
 
 
 def make_plan(*dependencies):

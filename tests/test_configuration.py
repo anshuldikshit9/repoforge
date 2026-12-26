@@ -1,9 +1,9 @@
 from pathlib import Path
 import pytest
 import yaml
-from educosys_claude.config import UniqueKeyLoader
-from educosys_claude.mcp.educosys_mcp_config import load_educosys_mcp_configs
-from educosys_claude.workspace import workspace_path
+from repoforge.config import UniqueKeyLoader
+from repoforge.mcp.repoforge_mcp_config import load_repoforge_mcp_configs
+from repoforge.workspace import workspace_path
 
 
 def test_yaml_rejects_duplicate_keys():
@@ -14,7 +14,7 @@ def test_yaml_rejects_duplicate_keys():
 def test_windows_mcp_paths_and_quotes_are_preserved(monkeypatch):
     monkeypatch.setenv('WORKSPACE_ROOT', 'C:\\Users\\Anshul\\Code')
     monkeypatch.setenv('GITHUB_TOKEN', 'quoted"value\\slash')
-    config = load_educosys_mcp_configs()
+    config = load_repoforge_mcp_configs()
     assert config['filesystem']['args'][-1] == 'C:\\Users\\Anshul\\Code'
     assert config['github']['env']['GITHUB_PERSONAL_ACCESS_TOKEN'] == 'quoted"value\\slash'
 

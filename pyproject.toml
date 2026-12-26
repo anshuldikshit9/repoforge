@@ -30,11 +30,11 @@ dependencies = [
 
 
 [tool.poetry]
-packages = [{include = "educosys_claude"}]
+packages = [{include = "repoforge"}]
 
 
 [tool.poetry.scripts]
-educosys_claude = "educosys_claude.main:run"
+repoforge = "repoforge.main:run"
 
 
 [build-system]

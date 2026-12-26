@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const markdown = require('../educosys_claude/web/static/markdown.js');
-const {Bridge,safePath,read} = require('../educosys_claude/web/static/files.js');
+const markdown = require('../repoforge/web/static/markdown.js');
+const {Bridge,safePath,read} = require('../repoforge/web/static/files.js');
 
 test('Markdown tables render as semantic, scrollable tables with inline formatting',()=>{
   const result=markdown.render('| Feature | Status |\n| --- | --- |\n| **Edits** | `ready` |');

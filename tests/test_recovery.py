@@ -1,6 +1,6 @@
-from educosys_claude.tasks.recovery import RecoveryManager
+from repoforge.tasks.recovery import RecoveryManager
 from test_tasks import make_plan
-from educosys_claude.tasks.task_store import SQLiteTaskStore
+from repoforge.tasks.task_store import SQLiteTaskStore
 
 
 def test_interrupted_task_can_resume_after_store_reopens(tmp_path):

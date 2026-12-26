@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from educosys_claude.web.retrieval import CodeIndex
+from repoforge.web.retrieval import CodeIndex
 
 CASES = [
     ("How does inventory reservation prevent overselling?", "inventory.py"),
