@@ -2,9 +2,6 @@
 name = "capstone-project"
 version = "0.1.0"
 description = "AI coding workspace with reviewable file edits, a web interface, and local agent workflows"
-authors = [
-    {name = "keertipurswani",email = "team@educosys.com"}
-]
 requires-python = ">=3.12,<4.0.0"
 dependencies = [
     "python-dotenv (>=1.2.2,<2.0.0)",
