@@ -1,8 +1,8 @@
-# CodePilot | AI Coding Workspace
+# RepoForge | AI Coding Workspace
 
-CodePilot indexes a selected codebase, retrieves relevant source context, and uses an LLM to propose file edits. The web workspace displays each change as a diff and requires an explicit accept or reject decision before an approved file is saved or downloaded.
+RepoForge indexes a selected codebase, retrieves relevant source context, and uses an LLM to propose file edits. The web workspace displays each change as a diff and requires an explicit accept or reject decision before an approved file is saved or downloaded.
 
-**Web app:** [Open CodePilot](https://codepilot-anshul.onrender.com) · **Source:** [GitHub repository](https://github.com/anshuldikshit9/codepilot-assistant)
+**Web app:** [Open RepoForge](https://codepilot-anshul.onrender.com) · **Source:** [GitHub repository](https://github.com/anshuldikshit9/repoforge)
 
 ## Resume-aligned overview
 
